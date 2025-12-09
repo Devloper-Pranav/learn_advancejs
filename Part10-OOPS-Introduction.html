@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JavaScript OOP Introduction</title>
+</head>
+<body>
+    <h1>ES6 JavaScript OOP Introduction</h1>
+
+    <h4>OOP (Object-Oriented Programming)</h4>
+    <p>OOP (Object-Oriented Programming) is an approach in programming in which data is encapsulated within objects and the object itself is operated on, rather thanits components pars.</p>
+
+    <h3>Coding Methodology / Style / Pattern</h3>
+    <ul>
+        <li>Code more Modular and Resuable</li>
+        <li>Well Organized Code</li>
+        <li>Easier to debug</li>
+        <li>Best for medium to large webiste projects</li>
+    </ul>
+
+    <ol>
+        <li>Class</li>
+        <li>Ojbect</li>
+    </ol>
+
+    <h3>Types of Methods</h3>
+    <ul>
+        <li>constructor</li>
+        <li>prototype or Methods</li>
+        <li>static</li>
+    </ul>
+
+
+
+
+    <script>
+        // Example
+        // class start{
+        //     count(){
+        //         console.log("Hello Everone!!")
+        //     }
+
+        //     print(){
+        //         console.log("Pranav Kumar");
+        //     }
+        // }
+
+        // let fun = new start();
+
+        // // console.log(fun);
+
+        // fun.count();
+        // fun.print();
+
+
+        // // Mubliple Parameter, Single constructor and methods we call multiple times gets different result Example 2
+
+        // class start{
+        //     constructor(name, subs){
+        //         // let title = name;
+        //         this.title = name;
+        //         this.subscriber = subs;
+        //         console.log("Constructor Function!!");
+        //     }
+
+        //     show(){
+        //         // console.log("Welcome Back to The " + this.title);
+
+        //         console.log(`Welcome to The ${this.title} and Subscribers is ${this.subscriber}`);
+        //     }
+        // }
+
+        // let fun = new start("Codeitsolutionhub", 25000);
+        // let zz = new start("Pranav Kumar", 2607);
+        
+        // // fun.title = "Codeitsolutionhub";
+
+        // fun.show();
+        // zz.show();
+
+
+
+
+        // Satic k sath Example 3
+
+        class start{
+            constructor(name, subs){
+                this.title = name;
+                this.subscriber = subs;
+                console.log("Constructor Function!!");
+            }
+
+            show(){
+
+                console.log(`Welcome to The ${this.title} and Subscribers is ${this.subscriber}`);
+            }
+
+            static thirdMethod(){
+                console.log("Static Method Function!!");
+            }
+        }
+
+        let fun = new start("Codeitsolutionhub", 25000);
+        fun.show();
+
+        start.thirdMethod();   // classname se call hoga
+
+    </script>
+    
+
+
+</body>
+</html>

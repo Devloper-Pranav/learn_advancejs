@@ -1,0 +1,1 @@
+Hello Everyone, this is fetch API Method in JavaScript.

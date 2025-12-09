@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JS Iterators</title>
+</head>
+<body>
+    <h1>ES6 JS Iterators</h1>
+
+    <script>
+        // Example 1
+        // let a = ["One","Two","Three"];
+        // let b = a[Symbol.iterator](); 
+
+        // // console.log(a);
+        // //console.log(typeof a[Symbol.iterator]); //Symbol return function
+
+        // // console.log(b);
+        // b.next();
+        // b.next();
+        // // console.log("Test");
+        // // console.log("Testing");
+        // console.log(b.next().value);
+        // console.log(b.next().done);
+
+
+        // Example 2
+
+        // let a = ["One","Two","Three"];
+        // let a = "Codeitsolutionhub";
+        // let b = a[Symbol.iterator]();
+        
+        // let response = b.next();
+        // for(let res of a){
+        //     console.log(res);
+        // }
+
+        // console.log(response);
+
+        // while(!response.done){
+        //     console.log(response.value);
+        //     response = b.next();
+        // }
+
+
+        // Example 3
+
+        const customFunction = (res) => {
+            let initialValue = 0;
+            return{
+                next(){
+                    return {
+                        value: res[initialValue++],
+                        // done:false
+                        done:initialValue < res.length + 1 ? false : true
+                    }
+                }
+            }
+        }
+
+        let a = ["One","Two","Three","Four","Five"];
+        let b = customFunction(a);
+        console.log(b.next());
+        console.log(b.next());
+        console.log(b.next());
+        console.log(b.next());
+        console.log(b.next());
+        console.log(b.next());
+
+
+    </script>
+
+</body>
+</html>

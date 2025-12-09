@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Class Inheritance</title>
+</head>
+<body>
+    <h1>ES6 class inheritance</h1>
+
+    <script>
+        // Example 1
+        class school{
+            constructor(name){
+                this.protitle = name;
+                console.log(`Constructor : School ${this.protitle}`);
+            }
+
+            students(){
+                console.log(`Prototype-1: School ${this.protitle}`);
+            }
+        }
+
+        class professor extends school{
+            // constructor(name){
+            //     super();
+            //     console.log(`Constructor : Teacher ${name}`);
+            // }
+
+            //Again define students()
+            students(){
+                // super.students();
+                // console.log(`Prototype-2: Teacher ${this.protitle}`);
+
+                // sequence or order change 'Prototype-2' then 'Prototype-1' 
+                
+                console.log(`Prototype-2: Teacher ${this.protitle}`);
+                super.students();
+            }
+        }
+
+        let a  = new professor("Pranav Kumar");
+        a.students();
+
+    </script>
+
+</body>
+</html>

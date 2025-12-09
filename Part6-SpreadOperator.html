@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Spread Operator</title>
+</head>
+<body>
+    <h1>ES6 Spread Operator</h1>
+
+    <script>
+        // Example 1
+        // function demo(title, ...args){
+        //     let demo = 0;
+        //     for(let i in args){
+        //         demo += args[i];
+        //     }
+        //     console.log(arguments);
+        //     document.write(demo);
+        //     console.log(`Welcome back ${title}`);
+        // }
+
+        // let arr = [20,40,60];
+
+        // console.log(...arr);
+        // demo("Codeitsolutionhub", ...arr);
+
+
+        // Example 2
+        // let arr = [20,40,60];
+
+        // console.log(arr);
+        // console.log([...arr]);
+
+
+        // let arr1 = [20,40,60];
+        // let arr2 = arr1;
+
+        // arr1.push(100,150);
+
+        // console.log(arr2);
+        // console.log([...arr2]);
+
+
+
+        // let arr1 = [20,40,60];
+        // let arr2 = [...arr1];
+
+        // arr1.push(100,150);
+
+        // console.log(arr1);
+        // console.log(arr2);
+
+
+
+        // let arr1 = [20,40,60];
+        // let arr2 = [80,100];
+
+        // // let arr3 = arr1.concat(arr2);
+
+        // let arr3 = [5,...arr1, ...arr2,200];
+
+        // console.log(arr3);
+        // // console.log(arr2);
+
+
+        // Case object
+        // let obj1 = {
+        //     name: "Codeitsolutionhub",
+        //     owner: "Pranav Kumar"
+        // }
+
+        // let obj2 = {
+        //     title: "IT Solution"
+        // }
+
+        // let obj3 = {...obj1, ...obj2}
+
+        // console.log(obj3);
+
+
+
+
+        let arr1 = [20,40,60,80,100,200];
+
+        console.log(arr1);
+        console.log(...arr1);
+        console.log(Math.max(...arr1));
+
+
+    </script>
+</body>
+</html>

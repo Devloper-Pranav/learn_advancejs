@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JS Ajax</title>
+</head>
+<body>
+    <h1>ES6 JS Ajax Method</h1>
+    <p id="para"></p>
+    <button onclick="fetchData()">Click Me</button>
+    <script>
+        // Example
+        const fetchData = ()=>{
+            let ajaxHttp = new XMLHttpRequest();
+
+            ajaxHttp.onreadystatechange = function(){
+                if(this.readyState == 4 && this.status == 200){
+                    console.log(this.responseText);
+
+                    document.getElementById("para").innerHTML = this.responseText;
+                }else  if(this.readyState == 4 && this.status == 400){
+                    console.log(this.responseText);
+
+                    document.getElementById("para").innerHTML = "Data Not Found";
+                }
+            }
+
+            // console.log(ajaxHttp);
+
+            //ajaxHttp.open("GET", "content.txt", true);  //offline method
+
+            ajaxHttp.open("GET", "https://jsonplaceholder.typicode.com/posts", true);  //Online method
+
+            ajaxHttp.send(); 
+
+        }
+    </script>
+</body>
+</html>

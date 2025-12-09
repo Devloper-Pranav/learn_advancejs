@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Destructuring Array</title>
+</head>
+<body>
+    <h1>ES6 Destructuring Array</h1>
+
+    <script>
+        // Example 1
+        // let data = ["Codeitsolutionhub", 25000, "India"];
+
+        // let data = ["Codeitsolutionhub", 25000, "India"];
+
+        // // Old method or tarika
+        // // let title = data[0];
+        // // let title = data[0]; 
+
+        // // New method or tarika
+        // // let [title,subscriber,country] = data;
+        // let [title,subscriber= 10000,country] = data;
+
+        // // console.log(data);
+
+        // // console.log(title);
+
+        // console.log(title);
+        // console.log(subscriber);
+        // console.log(country);
+
+
+
+        // // Nested Array Case
+
+        // let data = ["Codeitsolutionhub", 25000, "India", ["Pranav Kumar","New Delhi"]];
+
+        // // let [title,subscriber= 10000,country,[owner,city]] = data;
+
+        // let [title, ...args] = data;
+
+        // // console.log(title);
+        // // console.log(subscriber);
+        // // console.log(country);
+        // // console.log(owner);
+        // // console.log(city);
+
+        // console.log(title);
+        // console.log(args);
+
+
+        // function k sath 
+
+        // // let data = ["Codeitsolutionhub", 25000, "India"];
+
+        // // let [title, ...args] = data;
+
+        // function data([title, sub, country]){
+        //     console.log(title);
+        //     console.log(sub);
+        //     console.log(country);
+        // }
+
+        // data(["Codeitsolutionhub", 25000, "India"]);
+
+
+
+
+
+
+
+        // let data = ["Codeitsolutionhub", 25000, "India"];
+
+        // let [title, ...args] = data;
+
+        function data(){
+            return ["Codeitsolutionhub", 25000, "India"];
+        }
+
+        let [title, sub, country] = data();
+
+        console.log(title);
+        console.log(sub);
+        console.log(country);
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JS Generator</title>
+</head>
+<body>
+    <h1>ES6 JS Generator</h1>
+
+    <script>
+        // Example 1
+        //Normal function
+        // function gen(){
+        //     console.log("one");
+        //     console.log("two");
+        //     console.log("three");
+        // }
+        // gen();
+
+        //Generator function
+        // function *gen(){
+        //     yield("one");
+        //     yield("two");
+        //     yield("three");
+        //     yield("four");
+        // }
+        // let a = gen();
+        // console.log(a.next());
+        // a.next();
+        // a.next();
+        // console.log(a.next());
+        // // console.log(a.next());
+
+
+        //Generator function
+        // function *gen(){
+        //     yield("one");
+        //     yield("two");
+        //     yield("three");
+        //     yield("four");
+        // }
+        // let a = gen();
+        // for(let response of a){
+        //     console.log(response);
+        // }
+
+
+        //Generator function
+        // function *gen(){
+        //     let res = (yield) / 10;
+        //     console.log(`Response : ${res}`);
+        // }
+        // let a = gen();
+        // a.next();
+        // a.next(500);
+        
+        
+        //Generator function
+        // function *gen(){
+        //     let arr = [yield, yield, yield]
+        //     console.log(`Response : ${arr[0]}`);
+        // }
+        // let a = gen();
+        // a.next();
+        // a.next(100);
+        // a.next(200);  
+        // a.next(300); 
+        
+        //Generator function
+        // function *gen(){
+        //     yield 100
+        //     // yield ["JS","ReactJS","NodeJS"];
+        //     yield* ["JS","ReactJS","NodeJS"];
+        // }
+        // let a = gen();
+        // console.log(a.next());
+        // console.log(a.next());
+        // console.log(a.next());
+        // console.log(a.next());
+        // console.log(a.next());
+
+
+
+        //Generator function ke sath spread operator 
+        // function *gen(){
+        //     yield 100
+        //     yield "JS"
+        //     yield "ReactJS"
+        //     yield "NodeJS"
+        // }
+        // let a = gen();
+        // console.log(a.next());
+        // console.log([...a]);
+
+
+        // Generator function me return milta hai 
+        function *gen(){
+            yield 100
+            yield "JS"
+            yield "ReactJS"
+            yield "NodeJS"
+        }
+        let a = gen();
+        console.log(a.next());
+        console.log(a.return("Function Ended..."));
+
+    </script>
+
+</body>
+</html>

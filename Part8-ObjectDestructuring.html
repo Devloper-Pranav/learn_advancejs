@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Destructuring Object</title>
+</head>
+<body>
+    <h1>ES6 Destructuring Object</h1>
+
+    <script>
+        // let data = {
+        //     title: "Codeitsolutionhub",
+        //     count: 25000
+        // }
+
+        // console.log(data);
+
+
+        let data = {
+            title: "Codeitsolutionhub",
+            count: 25000
+        }
+
+        // let {title, count} = data;
+
+        //console.log(title);    // Codeitsolutionhub
+        //console.log(count);    // 25000
+        
+        // To Change Key
+        let {title:name, count:sub} = data;
+
+        // let {name, sub} = data; 
+       
+        console.log(name);  // undefined
+        console.log(sub);   // undefined
+    </script>
+
+</body>
+</html>

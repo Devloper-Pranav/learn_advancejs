@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Rest Operator</title>
+</head>
+<body>
+    <h1>ES6 Rest Operator</h1>
+
+    <script>
+        // Older way Example
+        // let numbers = [1,2,3,4,5,6,7,8];
+
+        // function total(toAdd)
+        // {
+        //     let result = 0;
+
+        //     for(let i = 0; i < toAdd.length; i++)
+        //     {
+        //         result += toAdd[i];
+        //     }
+        //     return result;
+        // }
+
+        // console.log(total(numbers));
+
+
+        // Example 2
+        // function demo()
+        // {
+        //     let demo = 0;
+        //     for(let i in arguments){
+        //         demo += arguments[i];
+        //     }
+        //     console.log(demo)
+        // }
+
+        // demo("Pranav",20,40,60);
+
+
+        // Example 3
+        function demo(title, ...args){
+            let demo = 0;
+            for(let i in args){
+                demo += args[i];
+            }
+            console.log(arguments);
+            console.log(demo);
+            document.write(demo);
+            console.log(`Welcome back ${title}`);
+            // console.log(`Welcome back ${args}`);
+        }
+
+        demo("Codeitsolutionhub", 20,40,60,5,100,400);
+
+    </script>
+    
+</body>
+</html>

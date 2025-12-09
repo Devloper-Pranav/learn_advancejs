@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Arrow Function</title>
+</head>
+<body>
+    <h1>ES6 Arrow Function</h1>
+
+    <button>Click Me</button>
+
+    <script>
+
+    // Normal Function
+    // let demo = function(text) {
+    //     return `Hello ${text}`;
+    // }
+
+    // console.log(demo("Everyone")); 
+    // document.write(demo("Everyone"));  
+    
+    
+    // Arrow Function Example 1
+    // let demo = (text)=> {
+    //     return `Hello ${text}`;
+    // }
+
+    // console.log(demo("Everyone, Welcome Back!!")); 
+    // document.write(demo("Everyone, Welcome Back!!"));
+    
+    
+    // Arrow Function shorthand Code Example 2 (It is applicable for only 'One line Code')
+    // let demo = (text)=> `Hello ${text}`;
+
+    // console.log(demo("Everyone, Welcome Back!!")); 
+    // document.write(demo("Everyone, Welcome Back!!"));
+
+
+    // Arrow Function more shorthand Code Example 3 (It is applicable for only 'One line Code')
+    // let demo = text => `Hello ${text}`;
+
+    // console.log(demo("Everyone, Welcome Back!!")); 
+    // document.write(demo("Everyone, Welcome Back!!"));
+
+    // To Check 'demo' is a type of function or not
+    // console.log(typeof demo);
+
+
+
+    // Arrow Function more shorthand Code Example 4 (It is applicable for only 'One line Code')
+    // let demo = () => console.log("Everyone, Welcome Back!!");
+
+    // console.log(demo());
+    // console.log(typeof demo);
+
+
+    // Normal Arrow Function old tradition Static Variable Example 5
+    // let fn = () => {
+    //     let a = 5;
+    //     let b = 3;
+    //     return a + b;
+    // } 
+
+    // console.log(fn());
+
+
+    // Normal Arrow Function old tradition dynamic Variable Example 7
+    // let fn = (a,b) => {
+    //     return a + b;
+    // } 
+
+    // console.log(fn(8,5));
+
+
+    // Normal Arrow Function old tradition dynamic Variable short code Example 8
+    // let fn = (a,b) => a + b ;
+
+    // console.log(fn(90,5));
+
+
+    // Arrow Function setTimeout() Example 9
+    // setTimeout(() => console.log("Hello Codeitsolutionhub"),1000);
+
+
+    // Normal Function 'this' Example 10
+    // function fun(){
+    //     console.log(this);
+    // }
+    // fun();
+
+
+
+    // Arrow Function Same Scenerio uses with 'this' Example 11
+    // let fun = () => console.log(this);
+    // fun();
+
+
+    // Normal function returns 'buttons of elements' but
+    // Arrow function returns 'window object'
+    let button = document.querySelector("button");
+    let fun = () => console.log(this);
+    // fun();
+
+    // function fun(){
+    //     console.log(this);
+    // }
+
+    button.addEventListener("click", fun)
+
+    </script>
+</body>
+</html>

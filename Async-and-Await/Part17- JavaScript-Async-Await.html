@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JS Async & Await</title>
+</head>
+<body>
+    <h1>ES6 JS Async & Await</h1>
+
+    <script>
+        // Example 1 : Normal Function
+        // function demo(){
+        //     console.log("Hello Everyone !!")
+        // }
+        // demo()
+
+        // Example 2 : Async Function
+        // async function demo(){
+        //     return "Hello Everyone !!";
+        // }
+        // // console.log(demo());
+        // demo().then((success)=>{
+        //     console.log(success);
+        // })
+
+
+
+        // Example 2 short form of Code: Async Function
+        // let demo = async () => {
+        //     return "Hello Everyone !!";
+        // }
+        // demo().then((success)=>{
+        //     console.log(success); 
+        // })
+
+        // let demo = async () => "Hello Everyone !!"
+        // demo().then((success)=>{
+        //     console.log(success); 
+        // })
+
+
+
+
+        //Example 2 : Async Function
+        // async function demo(){
+        //     console.log("2: Test");
+        //     await console.log("3: Test");
+        //     console.log("4: Test");
+        // }
+        // console.log("1: Test");
+        // demo();
+        // console.log("5: Test");
+
+
+
+        //Example 3 : with products.json file uses Async Function
+        // async function demo(){
+        //     console.log("2: Test");
+        //     const res = await fetch("products.json")
+        //     console.log("3: Test");
+        //     const result = await res.json();
+        //     return result;
+        // }
+        // console.log("1: Test");
+        // const data = demo();
+        // console.log("4: Test");
+        // console.log("Response:", data);
+
+
+
+        // async function demo(){
+        //     const res = await fetch("products.json");
+        //     const result = await res.json();
+        //     return result;
+        // }
+        // const data = demo();
+        // data.then((success) => {
+        //     // console.log(success);
+        //     console.log(success1);
+        // }).catch((error) => {
+        //     console.log("Data Not Found");
+        // })
+
+        //short code
+        async function demo(){
+            return (await fetch("products.json")).json();
+        }
+        const data = demo();
+        data.then((success) => {
+            console.log(success);
+            // console.log(success1);
+        }).catch((error) => {
+            console.log("Data Not Found");
+        })
+
+    </script>
+
+</body>
+</html>

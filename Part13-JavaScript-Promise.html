@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JS Promise</title>
+</head>
+<body>
+    <h1>ES6 JS Promise</h1>
+
+    <script>
+        // Example 1
+
+        // let status = true;
+
+        // let pro = new Promise(function (success, reject){
+        //     if(status){
+        //         success("It's working");
+        //     }
+        //     else{
+        //         reject("It's not working");
+        //     }
+        // })
+
+        // console.log(pro);
+
+
+
+        // Example 2
+
+        function pro (status){
+            return pro = new Promise(function (success, reject){
+                console.log("Loading...");
+                setTimeout(()=>{
+                    if(status){
+                        success("It's working");
+                    }
+                    else{
+                        reject("It's not working");
+                    }
+                }, 1200)
+            // if(status){
+            //     success("It's working");
+            // }
+            // else{
+            //     reject("It's not working");
+            // }
+        })
+        }
+
+
+        // let onFulfiled = (success) => {
+        //     console.log(success);
+        // }
+
+        // let onRejected = (error) => {
+        //     console.log(error);
+        // }
+
+        // console.log(pro(false));
+
+        //pro(true).then(onFulfiled).catch(onRejected);   //method chaining k through JS
+
+         //pro(false).then(onFulfiled).catch(onRejected);   //method chaining k through JS
+
+
+         pro(true).then((success) => {
+            console.log(success);
+        }).catch((error) => {
+            console.log(error);
+        });
+
+    </script>
+</body>
+</html>

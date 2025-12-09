@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JS Promise All</title>
+</head>
+<body>
+    <h1>ES6 JS Promise All</h1>
+
+    <script>
+        // Example
+        // let pro_1 = new Promise(function(success, reject){
+        //     setTimeout(()=>{
+        //         console.log(`This is the first promise function successfully`);
+        //         success("first is working");
+        //     }, 1000)
+        // })
+
+
+        // let pro_2 = new Promise(function(success, reject){
+        //     setTimeout(()=>{
+        //         console.log(`This is the second promise function successfully`);
+        //         success("second is working");
+        //     }, 2000)
+        // })
+
+        //  let pro_3 = new Promise(function(success, reject){
+        //     setTimeout(()=>{
+        //         console.log(`This is the third promise function reject`);
+        //         reject("third is not working");
+        //     }, 3000)
+        // })
+
+        // Promise.all([pro_1,pro_2,pro_3]).then((success)=>{
+        //     console.log(success);
+        // }).catch((error)=>{
+        //     console.log(error);
+        // })
+
+
+
+     
+
+
+        let promiseAll = (successData, stepData, condition)=>{
+            return function(success, reject){
+                setTimeout(()=>{
+                    // if(condition === "success"){
+                    //     console.log(`This the ${stepData} promise function successfully`);
+                    //     success("first is working !!");
+                    // }else{
+                     if(condition === "success"){
+                        console.log(`This the ${stepData} promise function successfully`);
+                        success(successData);
+                    }else{
+                       console.log(`This the ${stepData} promise function Reject`);
+                        reject("Data is not working !!"); 
+                    }
+                }, successData * 100)
+            }
+        }
+
+        let pro_1 = new Promise(promiseAll(10,"First", "success"));
+
+        let pro_2 = new Promise(promiseAll(20,"Second", "success"));
+
+        let pro_3 = new Promise(promiseAll(30,"third", "success"));
+
+         let pro_4 = new Promise(promiseAll(40,"Fourth", "reject"));
+
+
+        let total = 0;
+        Promise.all([pro_1,pro_2,pro_3]).then((success)=>{
+            for(let i in success){
+                total += success[i]
+            }
+            console.log(`Success promise: ${success}`)
+            // console.log(success);
+            console.log(`Total: ${total}`);
+        }).catch((error)=>{
+            console.log(error);
+        })
+
+    </script>
+
+</body>
+</html>

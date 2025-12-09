@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 JS Symbol</title>
+</head>
+<body>
+    <h1>ES6 JS Symbol</h1>
+
+    Loop(for, while, do-while) me aur Database me Sysmbols ko ignore kar deta ye sirf Frontend me data ko unique banane k liye use karte hai only
+
+    <script>
+        // Example 1
+        // let a = Symbol("Codeitsolutionhub");
+        // let b = Symbol("Codeitsolutionhub");
+
+        // let c = "Codeitsolutionhub";
+        // let d = "Codeitsolutionhub";
+        // // console.log(a);
+        // // console.log(typeof a);
+
+        // console.log(a == b);
+        // console.log(c == d);
+
+
+        // let a = Symbol("Codeitsolutionhub");
+        // // console.log(a);
+        // //alert(a); // error: Cannot convert a Symbol value to a string
+
+        // //alert(a.toString()); // it convert a Symbol value to a string from toString() method
+
+        // alert(a.description); // to get only Key like 'Codeitsolutionhub'
+
+        // console.log(a.description);
+
+
+        let a = Symbol("test");
+        let b = {
+            name : "Codeitsolutionhub",
+            // [a] : "26k"
+        }
+
+        b[a] = "28k"; 
+        console.log(b);
+        console.log(b.name);
+        //console.log(b.a);   // object k cae me :- To get Symbol() value: undefined
+
+        console.log(b[a]);      // value get: 28k
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Template String</title>
+
+</head>
+<body>
+    <h1>ES6 Template String</h1>
+    <script>
+        // Normal Catcat Example
+        // let a = "Codeitsolutionhub";
+        // console.log("Hello" + " " + a);
+
+        // Template Back Tick Merged Variable & String Example 1
+        // let a = "Codeitsolutionhub";
+        // console.log(`Hello ${a} is a Freelance IT Solution`);
+
+        // Template Back Tick Space b/w String Example 2
+        // let a = `Hello 
+        // Codeitsolutionhub is a 
+        //             Freelance IT Solution `;
+        // console.log(a);
+        // document.write(a);
+
+        // Template Back Tick multiple variables Example 3  
+        // let a = "Hello";
+        // let b = "Codeitsolutionhub is a";
+        // let c = "Freelance IT Solution";
+        // console.log(`${a} ${b} ${c}`);
+        // document.write(`${a} ${b} ${c}`);
+
+
+         // Template Back Tick Functions Example 4 
+         let first_string_1 = "Welcome Back to";
+         let second_string_2 = "Codeitsolutionhub";
+
+         function demo(string_1, string_2)
+         {
+            return `${string_1} ${string_2}`;
+         }
+
+         let x = `Hello ${demo(first_string_1, second_string_2)}`;
+
+         console.log(x);
+         document.write(x);
+
+    </script>
+</body>
+</html>

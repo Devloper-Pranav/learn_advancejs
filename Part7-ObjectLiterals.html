@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ES6 Object Literals</title>
+</head>
+<body>
+    <h1>ES6 Object Literals</h1>
+
+    <script>
+        // object Example 
+
+        // let name = "Codeitsolutionhub";
+        // let owner = "Pranav Kumar";
+        // let obj = {
+        //     // name: name,
+        //     // owner: owner
+        //     name,
+        //     owner
+        // };
+
+        // console.log(obj);
+
+
+        // Older version Example
+        // let n = "name";
+        // let n = "title";
+
+        // let obj = {
+        //     [n + "_name"]: "Codeitsolutionhub is a IT Solution",
+        //     owner: "Pranav Kumar",
+        //     // fees:function(){
+        //     //     return `${this.title_name} ${this.owner}`
+        //     // }
+
+        //     // ['fees count']:function(){
+        //     //     return `${this.title_name} ${this.owner}`
+        //     // }
+
+        //     ['fees count'](){
+        //         return `${this.title_name} ${this.owner}`
+        //     }
+
+        // };
+
+        // console.log(obj);
+        // console.log(obj.fees());
+        // console.log(obj['fees']());
+        // console.log(obj['fees count']());
+
+        let title = "Codeitsolutionhub";
+        let title2 = "Pranav Kumar";
+
+        const channel = (name, owner) => {
+            return {
+                name,
+                owner
+            }
+        }
+
+        console.log(channel(title, title2));
+
+
+    </script>
+</body>
+</html>
